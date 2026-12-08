@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:30:49Z",
+  "updated_at": "2026-12-08T07:31:50Z",
   "tracked_tickers": [
     "IONQ",
     "QNT",
@@ -27,273 +27,274 @@
   ],
   "latest_arxiv_papers": [
     {
-      "arxiv_id": "2612.06039v1",
+      "arxiv_id": "2612.10562v1",
       "modality_id": "trapped-ion",
       "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates",
-      "authors": "Agustin Valdes Martinez, Kyle DeBry, Alexandra Plocki, Robert McConnell et al.",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "quant-ph",
-        "physics.atom-ph"
-      ],
-      "summary": "Multi-level entangling gates, which entangle large manifolds of internal states of trapped ions, are an emerging tool for increasing the performance of a quantum system without increasing the number of ions. However, these gates are especially sensitive to breakdown of the Lamb-Dicke approximation, exhibiting large infidelities even in the absence of expe...",
-      "url": "http://arxiv.org/abs/2612.06039v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.06039v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.05814v1",
-      "modality_id": "trapped-ion",
-      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method",
-      "authors": "Melvina Quartey, Oskari Kerppo, Ossi Niemimäki, William Steadman et al.",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "quant-ph",
-        "physics.comp-ph"
-      ],
-      "summary": "Quantum algorithms for computational fluid dynamics can encode a lattice field in a number of qubits logarithmic in the number of sites, but reading out the full field requires a number of measurements that grows exponentially with the size of the register. We avoid this bottleneck by measuring a global observable, the acoustic energy, which in the quantu...",
-      "url": "http://arxiv.org/abs/2612.05814v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.05814v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.05730v1",
-      "modality_id": "trapped-ion",
-      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Perfect Secrecy under Quantum Key Reuse: Copy Thresholds, Onset, and Noise",
-      "authors": "Michael Ilan, Nir Sharon, Ira Wolfson",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "quant-ph",
-        "cs.IT"
-      ],
-      "summary": "The one-time pad is unconditionally secure but cannot be reused. For quantum messages a sharper reuse question arises: one key encrypting many identical copies at once, and it is generically unsafe, since copies can leak what a single copy hides. We show that this reuse nonetheless has an exact, unconditionally secure regime, and we determine its entire b...",
-      "url": "http://arxiv.org/abs/2612.05730v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.05730v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.06205v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
-      "authors": "Sridhar Prabhu, Saeed A. Khan, Mandar M. Sohoni, Ishaan Kannan et al.",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that assume the sensor is initialized in a ...",
-      "url": "http://arxiv.org/abs/2612.06205v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.06205v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.05234v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Degenerate Parametric Amplification in a Superconducting Millimeter-Wave Nanowire Resonator",
-      "authors": "Mohammad Farhan Rawnak, Debadri Das, Kevin Multani, Amir H. Safavi-Naeini et al.",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
+      "title": "Geometric engineering of Floquet bands in driven systems",
+      "authors": "Giuseppe Bevilacqua, Michele Burrello, Sandro Wimberger, Luca Lepori",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
       "categories": [
         "quant-ph",
         "cond-mat.mes-hall",
-        "physics.app-ph"
+        "cond-mat.quant-gas",
+        "cond-mat.str-el"
       ],
-      "summary": "Low-noise parametric amplification at millimeter-wave (mm-wave) frequencies is an important capability for extending superconducting quantum measurements and ultrasensitive detection beyond the conventional microwave regime. Here, we demonstrate a resonant nanowire kinetic-inductance parametric amplifier (NKIPA) operating near $91~\\mathrm{GHz}$ at a devic...",
-      "url": "http://arxiv.org/abs/2612.05234v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.05234v1.pdf"
+      "summary": "Periodically driven ultracold atoms provide a versatile platform for engineering Floquet band structures with nontrivial topology. In a two-level system driven at two different frequencies, topological Floquet bands give rise to a quantized energy pump between the drives, which however cancels when both bands are equally populated, as typically occurs und...",
+      "url": "http://arxiv.org/abs/2612.10562v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10562v1.pdf"
     },
     {
-      "arxiv_id": "2612.04963v1",
-      "modality_id": "topological-cat",
-      "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
+      "arxiv_id": "2612.10163v1",
+      "modality_id": "trapped-ion",
+      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Squeezing-invariant bosonic codes",
-      "authors": "Mohammad Ayyash, Baptiste Royer",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
+      "title": "Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor",
+      "authors": "Hrant Gharibyan, Siddharth Hariprakash, Nicholas E. Sherman, Cheng-Ju Lin et al.",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
       "categories": [
         "quant-ph",
-        "cond-mat.other"
+        "cond-mat.dis-nn",
+        "hep-th"
       ],
-      "summary": "Gottesman, Kitaev and Preskill (GKP) [Phys. Rev. A 64, 012310 (2001)] constructed a translation-invariant bosonic quantum error-correcting code from the eigenstates of the displacement operator, which possesses a grid structure in the quadrature-variables phase space. In this paper, we construct a squeezing-invariant bosonic code from the eigenstates of t...",
-      "url": "http://arxiv.org/abs/2612.04963v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.04963v1.pdf"
+      "summary": "Out-of-time-ordered correlators (OTOCs) quantify the quantum butterfly effect, the sensitivity of many-body dynamics to a local perturbation, and are leading candidates for a verifiable quantum advantage. In circuits without conservation laws, however, the butterfly signal decays with depth and falls below $10^{-2}$ by the time classical simulation become...",
+      "url": "http://arxiv.org/abs/2612.10163v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10163v1.pdf"
     },
     {
-      "arxiv_id": "2612.04827v1",
-      "modality_id": "annealing",
-      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
-      "domain_tag": "Quantum AI / Hybrid",
-      "title": "An $O\\big(g^{-2}\\log(g^{-1})\\big)$ bound on the time complexity of adiabatic ground-state tracking",
-      "authors": "Joseph Cunningham",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "Adiabatic quantum computing transforms a ground state of a Hamiltonian $H_0$ into a ground state of a Hamiltonian $H_1$ by transporting it along an interpolating path of ground states of Hamiltonians $H(s)$, for $s \\in [0,1]$. The time required to do this depends essentially on $g$, the gap between the ground energy and the rest of the spectrum. It is gen...",
-      "url": "http://arxiv.org/abs/2612.04827v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.04827v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.04812v1",
-      "modality_id": "annealing",
-      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
-      "domain_tag": "Quantum AI / Hybrid",
-      "title": "An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA",
-      "authors": "Ayan Biswas, Navin Kashyap, Aditya Gopalan",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "Parameter training in the quantum approximate optimization algorithm (QAOA) becomes prohibitively expensive at large circuit depths, motivating the use of prescribed (zero-training) parameter schedules. For certain parameter schedules, we analyze how the residual energy decays with the circuit depth $p$. A baseline analysis of piecewise-constant schedules...",
-      "url": "http://arxiv.org/abs/2612.04812v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.04812v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.06106v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
-      "authors": "Krishna Upadhyay, Daniel Liu, A. B. Siddique, Umar Farooq",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "summary": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with pee...",
-      "url": "http://arxiv.org/abs/2612.06106v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.06106v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.05999v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "SPARQ: Post-Quantum Location-Attested Spectrum Access with Bilateral Privacy for Database-Driven Cognitive Radio Networks",
-      "authors": "Saleh Darzi, Gökcan Cantali, Dina Abdelhadi, Attila Altay Yavuz et al.",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "cs.CR"
-      ],
-      "summary": "Database-driven cognitive radio networks (DB-CRNs) open licensed bands to secondary users (SUs) under the control of certified spectrum databases. The location and device data that each SU must report let the database track and profile it. The reported position is also asserted by the device, so a false report can obtain a grant the SU is not entitled to,...",
-      "url": "http://arxiv.org/abs/2612.05999v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.05999v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.05462v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
-      "authors": "Georgios Feretzakis, Alexandros Papaspyridis",
-      "published": "2026-12-03",
-      "updated": "2026-12-03",
-      "categories": [
-        "cs.CR",
-        "cs.NI"
-      ],
-      "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is known. We present a small regression dataset: twelve lab endpoints (nginx with OpenSSL 3.5) whose behaviour labels were confirmed by two ca...",
-      "url": "http://arxiv.org/abs/2612.05462v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.05462v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.04207v2",
+      "arxiv_id": "2612.11514v1",
       "modality_id": "superconducting",
       "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Facilities: An Efficiency Analysis and Cost Assessment",
-      "authors": "Grzegorz Lukasz Tatkowski, Matthew Dubiel, Matthew Ian Hollister, David Kendellen et al.",
-      "published": "2026-12-02",
-      "updated": "2026-12-03",
+      "title": "Ultra-high-rate qLDPC codes with static qubits",
+      "authors": "Laura Pecorari, Guido Pupillo",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
       "categories": [
-        "quant-ph",
-        "physics.app-ph"
+        "quant-ph"
       ],
-      "summary": "As efforts to realize large-scale fault-tolerant universal quantum computers continue, significant challenges are emerging pertaining to low temperature cryogenic infrastructure. In particular, precooling of 3He/4He dilution refrigerators to liquid helium temperatures using present cryocooler technology appears increasingly unattractive as superconducting...",
-      "url": "http://arxiv.org/abs/2612.04207v2",
-      "pdf_url": "http://arxiv.org/pdf/2612.04207v2.pdf"
+      "summary": "Quantum error correction can enable reliable quantum computation, but its physical-qubit overhead remains a major obstacle. High-rate codes, which encode many logical qubits within one block, reduce this overhead, but at the highest rates their connectivity requirements have mostly tied them to reconfigurable qubit platforms. Here we show that compact ult...",
+      "url": "http://arxiv.org/abs/2612.11514v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.11514v1.pdf"
     },
     {
-      "arxiv_id": "2612.03441v1",
+      "arxiv_id": "2612.11491v1",
+      "modality_id": "superconducting",
+      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Entangling two qubits with unequal couplings to a common cavity",
+      "authors": "Zheng-Hao Guo, Yi-Fan Ye, Zi-Min Li",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "When two qubits with equal bare frequencies couple unequally to a common cavity, different dispersive shifts break exchange resonance and limit entanglement generation. We develop a detuning-compensation scheme for Bell-state preparation and half-exchange entangling gates with fixed, unequal couplings. In the effective dispersive model, we derive the bare...",
+      "url": "http://arxiv.org/abs/2612.11491v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.11491v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.10466v1",
+      "modality_id": "superconducting",
+      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Removing a Distance Bound of Lifted qLDPC Codes through Homological Torsion",
+      "authors": "Yuliang Xiong, Yicheng Guang, Yueqi Chen, Xun Gao",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "A lift enlarges a sparse stabilizer code while preserving its local check pattern, but a short logical operator that can be reproduced at every lift degree bounds the distance of the entire lift family. Existing constructions seldom trace such a bound to a specific short logical operator, or state which permutations of the lift remove it. We develop paire...",
+      "url": "http://arxiv.org/abs/2612.10466v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10466v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.10596v1",
       "modality_id": "neutral-atom",
       "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "A categorical harness for simultaneous end-to-end compilation of variational quantum programs",
-      "authors": "Ximo Wang, Xi Zhao, Rui Li, Shikun Zhang et al.",
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
+      "title": "Direct spatiotemporal observation of spinons on a Rydberg quantum simulator",
+      "authors": "Tsz-Chun Tsui, Feng Chen, Xiaoyu Jiang, Wei Xu et al.",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
       "categories": [
+        "cond-mat.quant-gas",
         "quant-ph"
       ],
-      "summary": "Realizing large-scale fault-tolerant quantum computing hinges on quantum compilers to map abstract algorithms onto native physical hardware, yet existing compilation pipelines suffer from prohibitive compilation overheads, intricate hardware operations and degraded output fidelity, severely limiting their scalability. Choices made during gate decompositio...",
-      "url": "http://arxiv.org/abs/2612.03441v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.03441v1.pdf"
+      "summary": "Fractionalization underpins quantum spin liquids and their emergent gauge fields, deconfined quantum criticality and high-temperature superconductivity [Ann. Phys. 321, 2 (2006); Rep. Prog. Phys. 80, 016502 (2017); Science 303, 1490 (2004); Science 235, 1196 (1987); Rev. Mod. Phys. 78, 17 (2006)]. Ensemble-averaged spectroscopies average over many events,...",
+      "url": "http://arxiv.org/abs/2612.10596v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10596v1.pdf"
     },
     {
-      "arxiv_id": "2612.04502v1",
-      "modality_id": "topological-cat",
-      "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
+      "arxiv_id": "2612.10889v1",
+      "modality_id": "photonic",
+      "topic_stream": "光量子電腦與矽光子 (Photonic)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Combinatorial optimization with Majorana fermions",
-      "authors": "Jérémie Gince, Muhammad Zubair, Ahsan Javed Awan, Stefanos Kourtis",
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
+      "title": "Resource-Aware Optimization for Heralded GKP State Generators",
+      "authors": "Marc Fernández, Rohit Sarma Sarkar, Santiago Rodrigo, Carmen G. Almudéver et al.",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
       "categories": [
-        "cond-mat.str-el",
         "quant-ph"
       ],
-      "summary": "We present two families of approximate optimization algorithms based on the dynamics of Majorana fermions and benchmark them on the maximum cut (MaxCut) problem at large scales. The first family, called Majorana QAOA ($γ$QAOA), expresses the state prepared by the quantum approximate optimization algorithm (QAOA) as a superposition of fermionic Gaussian st...",
-      "url": "http://arxiv.org/abs/2612.04502v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.04502v1.pdf"
+      "summary": "Photonic quantum computers require non-Gaussian states, with Gottesman-Kitaev-Preskill (GKP) states being the leading encoding, and heralded generators are a widely studied method to prepare them. It was conjectured that the number of circuit parameters bounds the states these generators can produce, but proving when this bound is attained, and by which p...",
+      "url": "http://arxiv.org/abs/2612.10889v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10889v1.pdf"
     },
     {
-      "arxiv_id": "2612.03515v1",
+      "arxiv_id": "2612.10262v1",
+      "modality_id": "photonic",
+      "topic_stream": "光量子電腦與矽光子 (Photonic)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Engineering Determinism in Quantum Zeno Photonic Gates",
+      "authors": "Chitra Madhavi Vadlamani, Daniel Lopez, Yuping Huang",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "summary": "Scalable photonic quantum computing requires deterministic logic operations between single photons, because only such operations can be scaled into reliable quantum algorithms without heralding or post-selection. A controlled-phase gate based on quantum Zeno blockade in a $χ^{(2)}$ microresonator has been proposed as a promising route, but its operation i...",
+      "url": "http://arxiv.org/abs/2612.10262v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10262v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.10311v1",
       "modality_id": "annealing",
       "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
       "domain_tag": "Quantum AI / Hybrid",
-      "title": "Large-scale Simulation of Fermionic Dynamics with Or-Represented Quantum Algebra",
-      "authors": "Lukas Broers, Seiji Yunoki",
-      "published": "2026-12-02",
-      "updated": "2026-12-02",
+      "title": "A selective pulse sequence for implementing associative memory on two qutrites via quantum annealing",
+      "authors": "I. S. Pichkovskiy, V. E. Zobov",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
       "categories": [
-        "quant-ph",
-        "cond-mat.other"
+        "quant-ph"
       ],
-      "summary": "We present a high-performance framework for simulating fermionic dynamics generated by quadratic and quartic operators acting on arbitrary products of fermionic creation and annihilation operators. This method is a direct fermionic extension of the recently developed or-represented quantum algebra (ORQA) framework for large-scale simulations of spin syste...",
-      "url": "http://arxiv.org/abs/2612.03515v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.03515v1.pdf"
+      "summary": "In this work, we examine the implementation of associative memory with quantum annealing on a system of two qutrits. In the perspective of a possible experiment, a system of two spins is assumed: an electron triplet S = 1 and a nitrogen nucleus I = 1 of NV center in diamond. We have found a sequence of selective rotation operators to create a time-depende...",
+      "url": "http://arxiv.org/abs/2612.10311v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10311v1.pdf"
     },
     {
-      "arxiv_id": "2612.01486v1",
+      "arxiv_id": "2612.11354v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "Harvest-Now, Forge-Later: Classical Trust Ends at Removal, Not Adoption",
+      "authors": "Konstantinos Karagiannis",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "cs.CR",
+        "quant-ph"
+      ],
+      "summary": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption...",
+      "url": "http://arxiv.org/abs/2612.11354v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.11354v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.11211v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance",
+      "authors": "Vishnu Narayanan Anilkumar, Abhijith Babu, Nandana Thilak",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "summary": "Moving an application to post-quantum cryptography requires changes to its code, key formats, protocols, and deployment. Large language models can help with this work, but a successful patch leaves important questions unanswered: were all relevant assets found, were their replacements used correctly, and will the changed system still satisfy its security ...",
+      "url": "http://arxiv.org/abs/2612.11211v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.11211v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.10400v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "PQC Migration: End-to-End Performance Profiling of Quantum Cryptographic Algorithms in QUIC",
+      "authors": " Rahul, Manjesh K. Hanawal, Sameer G. Kulkarni, K Tirumaleswar Reddy",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "categories": [
+        "cs.CR"
+      ],
+      "summary": "Post-quantum signatures make the TLS 1.3 handshake several times larger, and QUIC limits what a server may send to an unvalidated client to three times the bytes it has received. We measure how this limit interacts with the ClientHello and with the certificate. We implement in aioquic, on the final FIPS 203 and FIPS 204 algorithms, three ClientHello key-s...",
+      "url": "http://arxiv.org/abs/2612.10400v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10400v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.10039v1",
       "modality_id": "neutral-atom",
       "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Engineering genuine multipartite entanglement in Rydberg atom arrays using a mobile atom",
-      "authors": "Keshav Venkataraman, Siddharth Seetharaman, Rejish Nath",
-      "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "title": "Matter Thermalization Without Thermal Photon Statistics in a Cavity-Coupled Rydberg Atom Array",
+      "authors": "Xiaoen Han, Wang Huang, Rui Cao, Jianmin Yuan et al.",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
       "categories": [
         "quant-ph",
-        "cond-mat.quant-gas",
-        "physics.atom-ph"
+        "cond-mat.quant-gas"
       ],
-      "summary": "The creation of various entangled states relies on quantum state engineering, which is essential for advancing quantum technologies. In this study, we show that genuine multipartite entangled states can be created in Rydberg atom arrays using a mobile atom, focusing on triangular and pyramidal geometries. This technique provides a complementary approach t...",
-      "url": "http://arxiv.org/abs/2612.01486v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.01486v1.pdf"
+      "summary": "Thermalization in interacting quantum many-body systems is commonly associated with equilibration across coupled degrees of freedom. Here we show that this expectation can fail in a cavity-coupled Rydberg atom array. Using matrix-product-state simulations, we identify a regime in which the atomic subspace exhibits conventional signatures of thermalization...",
+      "url": "http://arxiv.org/abs/2612.10039v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.10039v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.08831v1",
+      "modality_id": "trapped-ion",
+      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Experimental evaluation of quantum physically unclonable functions on cloud-accessible quantum processors",
+      "authors": "Moon-Seok Kim, Yongjin Yeom, Wonmin Son",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Quantum physically unclonable functions (QPUFs) offer device authentication based on quantum mechanical rather than computational assumptions, but their security analyses assume noiseless devices. We implement the phase-estimation QPUF of Ghosh et al. [Phys. Rev. Research 6, 043306 (2024)] as a two-stage quantum phase estimation protocol and run it on clo...",
+      "url": "http://arxiv.org/abs/2612.08831v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.08831v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.08813v1",
+      "modality_id": "annealing",
+      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
+      "domain_tag": "Quantum AI / Hybrid",
+      "title": "Instance hardness and hardware readiness for quantum optimization in breast-cancer screening: a pre-specified benchmark at operations and per-exam scale",
+      "authors": "Achraf Toufah, Rana Saad, Moulay Youssef El Hafidi",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "categories": [
+        "quant-ph",
+        "cs.ET"
+      ],
+      "summary": "Quantum optimization is a promising direction for healthcare operations, and identifying the instances that are hard for state-of-the-art classical solvers is the first step towards targeting it. We present a pre-specified benchmark of quantum-optimization candidates at the two scales of a breast-cancer screening service: national screening operations and...",
+      "url": "http://arxiv.org/abs/2612.08813v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.08813v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.07973v1",
+      "modality_id": "topological-cat",
+      "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
+      "authors": "Bhavay Tyagi, Nikolai A. Sinitsyn",
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph",
+        "nlin.SI",
+        "quant-ph"
+      ],
+      "summary": "We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$. Physically, they describe a Majorana fermion interacting with $N$ charged fermions, with linearly time-dependent energy levels and additional Coulomb-like interactions. The model is a many-body system that has only linear time-d...",
+      "url": "http://arxiv.org/abs/2612.07973v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.07973v1.pdf"
     }
   ]
 }
