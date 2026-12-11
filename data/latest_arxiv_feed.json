@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:17:53Z",
+  "updated_at": "2026-12-11T11:30:31Z",
   "tracked_tickers": [
     "IONQ",
     "QNT",
@@ -27,103 +27,251 @@
   ],
   "latest_arxiv_papers": [
     {
-      "arxiv_id": "2612.14505v1",
+      "arxiv_id": "2612.17131v1",
       "modality_id": "trapped-ion",
       "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Grover's Algorithm at Thirty: From Oracle Queries to Verified Answers",
-      "authors": "Mingzi Jin, Sicheng Hu, Yaqi Bu, Zhihao Zheng et al.",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
+      "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
+      "authors": "Aharon Brodutch, Andrii Maksymov, Dhruv Devulapalli, Jeremy Sage et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
       "categories": [
         "quant-ph"
       ],
-      "summary": "Grover's algorithm finds a marked item in an unstructured search space with a quadratic reduction in oracle queries. This review examines how the initial probability of a marked outcome and the intended use of the output guide the choice of search procedure. When the output must remain coherent, phase matching can give exact amplification for a known init...",
-      "url": "http://arxiv.org/abs/2612.14505v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14505v1.pdf"
+      "summary": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms. We present a distributed architecture for fault-tolerant quantum computing with trapped ions based on the walking cat architecture (WCA). We show that quantum Hamilton...",
+      "url": "http://arxiv.org/abs/2612.17131v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17131v1.pdf"
     },
     {
-      "arxiv_id": "2612.15295v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "arxiv_id": "2612.16703v1",
+      "modality_id": "trapped-ion",
+      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Guided Frontier: Using BP to Guide Dynamic-Programming Decoding of Quantum LDPC Codes",
-      "authors": "Anthony Leverrier",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "The Frontier decoder approximates logical-class probabilities in quantum low-density parity-check (qLDPC) memories by sweeping across fault locations, merging partial error patterns with the same unsatisfied checks and logical action, and summing their probabilities. A central open question left by Frontier is how to score partial states during this sweep...",
-      "url": "http://arxiv.org/abs/2612.15295v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.15295v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.14126v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs",
-      "authors": "Timo Hillmann, Trond Hjerpekjøn Haug",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "Modular surface-code processors require logical interfaces that tolerate noisy quantum links without demanding an impractical supply of intermodule entanglement. Teleporting every seam-crossing gate of a conventional distance-$d$ lattice-surgery merge preserves distance but consumes $2d-1$ Bell pairs per syndrome round. Bell-measurement surgery lowers thi...",
-      "url": "http://arxiv.org/abs/2612.14126v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14126v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.15365v1",
-      "modality_id": "neutral-atom",
-      "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets",
-      "authors": "Jackson C. Turner",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
+      "title": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+      "authors": "Maida Wang, Xiao Xue, Minh Chung, Tobias Guggemos et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
       "categories": [
         "quant-ph",
-        "physics.atom-ph",
-        "physics.comp-ph"
+        "cs.AI"
       ],
-      "summary": "Neutral-atom processors reconfigure their qubits by moving atoms with optical tweezers. In a recent logical-qubit experiment, transport is estimated to account for two thirds of the logical error rate of a circuit, almost all of it atom loss. Slower moves lose fewer atoms but lengthen the circuit, so processors need moves that are fast and that neither lo...",
-      "url": "http://arxiv.org/abs/2612.15365v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.15365v1.pdf"
+      "summary": "How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for language models, specifically by encoding relational information from history into quantum states, with the retrieval method determined by subsequent queries. ...",
+      "url": "http://arxiv.org/abs/2612.16703v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16703v1.pdf"
     },
     {
-      "arxiv_id": "2612.14627v1",
+      "arxiv_id": "2612.16538v1",
+      "modality_id": "trapped-ion",
+      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Banana codes: High-Rate Planar Quantum Error Correction",
+      "authors": "Yosi Atia, Dorit Aharonov, Zvika Brakerski, Maor Shutman et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph",
+        "cs.ET"
+      ],
+      "summary": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped un...",
+      "url": "http://arxiv.org/abs/2612.16538v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16538v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.17305v1",
+      "modality_id": "superconducting",
+      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Universal local decoders for confined quantum LDPC codes",
+      "authors": "Siddhant Midha, Sarang Gopalakrishnan, Dmitry A. Abanin",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees. To address this, we develop a universal \\emph{local inference} decoder, inspired by the statistical mechanics of cooling, whose computational efficiency follows directly from t...",
+      "url": "http://arxiv.org/abs/2612.17305v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17305v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.17296v1",
+      "modality_id": "superconducting",
+      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+      "authors": "Xinru Tang, Omprakash Chandra, Abhikbrata Sarkar, Ji Zou et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arra...",
+      "url": "http://arxiv.org/abs/2612.17296v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17296v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.17257v1",
+      "modality_id": "superconducting",
+      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
+      "authors": "Kun Liu, Shifan Xu, Yongshan Ding",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions in fault-tolerant overhead through higher encoding rates, making efficient $T$-state preparation o...",
+      "url": "http://arxiv.org/abs/2612.17257v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17257v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.17313v1",
       "modality_id": "neutral-atom",
       "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Geometry-dependent nonadditive spectra of three Rydberg atoms in a dual-species atom array",
-      "authors": "Kun-Peng Wang, Yi Chen, Xue-Yuan Wang, Peng Zhang et al.",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
+      "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+      "authors": "Yu-Cheng Duan, Huai-Fei Liang, Zi-Feng Li, Hao-Nan Lin et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
       "categories": [
-        "physics.atom-ph",
-        "quant-ph"
+        "quant-ph",
+        "physics.atom-ph"
       ],
-      "summary": "We report geometry-dependent nonadditive spectra of three individually positioned Rydberg atoms in a dual-isotope rubidium tweezer array. Species-selective excitation allows two outer $^{85}$Rb atoms to be prepared in a Rydberg state before spectroscopically probing the central $^{87}$Rb atom. For a principal-quantum-number difference $Δn=4$, the triple-e...",
-      "url": "http://arxiv.org/abs/2612.14627v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14627v1.pdf"
+      "summary": "The ability to physically move qubits while preserving their quantum states is a defining feature of neutral-atom quantum processors, enabling dynamically reconfigurable quantum interactions and circuits. Yet coherent transport has so far been confined to a single focal plane, where routing congestion and a finite field of view limit scaling. Here we demo...",
+      "url": "http://arxiv.org/abs/2612.17313v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17313v1.pdf"
     },
     {
-      "arxiv_id": "2612.14493v1",
+      "arxiv_id": "2612.17014v1",
       "modality_id": "neutral-atom",
       "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor",
-      "authors": "Daniel C. Cole, Ely Novakoski, Rich Rines, Bharath Thotakura et al.",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
+      "title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
+      "authors": "J. Chen, Y. Jing, D. Niu, E. Xiong et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
       "categories": [
         "quant-ph"
       ],
-      "summary": "Reconfigurable neutral atom arrays offer a path to universal quantum computation with modest physical-qubit overhead. Useful implementations must control the cost of entangling gates, qubit transport, and, where error detection and postselection are included, rejected measurements. We report on instantaneous quantum polynomial-time (IQP) circuit sampling ...",
-      "url": "http://arxiv.org/abs/2612.14493v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14493v1.pdf"
+      "summary": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate. We address both challenges on surface codes with a single causal, multi-scale convolutional arch...",
+      "url": "http://arxiv.org/abs/2612.17014v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17014v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.16934v1",
+      "modality_id": "neutral-atom",
+      "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Quantum metrology with time-reversed interactions in Rydberg atom arrays",
+      "authors": "Qian Liang, Chenxi Huang, Mingsheng Tian, Ruiyu Li et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "cond-mat.quant-gas",
+        "physics.atom-ph",
+        "quant-ph"
+      ],
+      "summary": "Many-body dynamics can generate quantum entanglement, yet the resulting complex correlations make this resource challenging to harness efficiently for quantum technologies. Here, we realize time reversal of many-body dynamics in programmable arrays of dipolar-interacting Rydberg atoms by coherently switching between two spin encodings with opposite exchan...",
+      "url": "http://arxiv.org/abs/2612.16934v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16934v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.16784v1",
+      "modality_id": "photonic",
+      "topic_stream": "光量子電腦與矽光子 (Photonic)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Efficient classical training of bosonic Born machines beyond binary outputs",
+      "authors": "Juan Pablo Rubio Pérez, Zoltán Kolarovszki, Bence Bakó, Zoltán Zimborás et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Born machines are quantum generative models that learn to produce samples resembling a given dataset. Their appeal stems from near-term protocols, such as Boson Sampling and its variants, which generate samples believed to be hard to produce classically. Training Born machines on realistic quantum hardware, however, requires costly measurements to estimat...",
+      "url": "http://arxiv.org/abs/2612.16784v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16784v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.16941v1",
+      "modality_id": "annealing",
+      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
+      "domain_tag": "Quantum AI / Hybrid",
+      "title": "Hamiltonian Updates for Quantum Finance: Symmetric Option Bounds and Portfolio Selection",
+      "authors": "Reinaldo O. Vianna, Diego L. B. Ferreira",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "We formulate moment-based bounds for European best-of options within the Hamiltonian Updates (HU) framework, offering a quadratic speed-up over classical semidefinite programs (SDPs). Congruence and trace normalization connect the Boyle-Lin SDP to density-matrix feasibility, alongside support reduction for singular moments. We derive both a conservative r...",
+      "url": "http://arxiv.org/abs/2612.16941v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16941v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.16547v1",
+      "modality_id": "annealing",
+      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
+      "domain_tag": "Quantum AI / Hybrid",
+      "title": "A few digital gates exponentially improve analog quantum computation",
+      "authors": "Hao Zhang, Fuqiang Guo, Miao Cai, Yanliang Guo et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph",
+        "cond-mat.dis-nn",
+        "cond-mat.str-el"
+      ],
+      "summary": "Local conservation laws divide the configurations of frustrated magnets, gauge theories and constrained optimization problems into topological sectors that no local move connects, and quantum annealing is trapped when the optimum lies in a sector that quantum fluctuations disfavor. We insert the logical operators of the constraint, strings that wind aroun...",
+      "url": "http://arxiv.org/abs/2612.16547v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16547v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.17145v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "Security evaluation framework for integrated photonic components in quantum key distribution",
+      "authors": "Chenyu Xu, Zhenbin Zhang, Ziji Wang, Xinze Li et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Integrated photonics provides a promising platform for compact, robust, and scalable quantum key distribution (QKD) systems. Current integrated QKD systems predominantly rely on standard process design kits developed for classical optical communications. Such components may satisfy conventional performance specifications while violating the device assumpt...",
+      "url": "http://arxiv.org/abs/2612.17145v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.17145v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.16811v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "High-rate quantum access network with discrete modulation",
+      "authors": "Yan Pan, Jiale Mi, Yiming Bian, Heng Wang et al.",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Quantum key distribution (QKD) generates information-theoretic secure keys and is emerging as a leading solution for long-term secure communications. As QKD advances toward ultra-high-speed, largescale networks, discrete modulation has become an attractive approach for quantum access networks owing to its hardware compatibility. However, existing discrete...",
+      "url": "http://arxiv.org/abs/2612.16811v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16811v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.16808v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "QuHash: A Hash-Based Incremental Set Commitment",
+      "authors": "Ori Newman, Michael Sutton,  Freshair",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "categories": [
+        "cs.CR"
+      ],
+      "summary": "We present QuHash, an incremental set commitment based on a post-quantum collision-resistant hash function. QuHash records insertions and deletions in an authenticated queue. Each deletion discards obsolete entries at the head and rotates surviving entries to the tail, inspecting at most six entries. We prove that the queue holds at most \\(2n\\) entries fo...",
+      "url": "http://arxiv.org/abs/2612.16808v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.16808v1.pdf"
     },
     {
       "arxiv_id": "2612.14286v1",
@@ -140,159 +288,6 @@
       "summary": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental challenge in realizing practical and scalable quantum networks. Conventional polarization stabilization schemes predominantly rely on reactive feedback, correcting channel-induced distortions only after they have been detect...",
       "url": "http://arxiv.org/abs/2612.14286v1",
       "pdf_url": "http://arxiv.org/pdf/2612.14286v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.14439v1",
-      "modality_id": "topological-cat",
-      "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Regarding the Nature of Neutrinos and Quantum Magic",
-      "authors": "Hieu The Pham, Martin Spinrath",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "hep-ph",
-        "hep-th",
-        "nucl-th",
-        "quant-ph"
-      ],
-      "summary": "The question if neutrinos are Dirac or Majorana fermions is an open issue. Recently, there have been hints that Nature might prefer parameters which are computationally less complex which can be measured in terms of a quantity called magic. In this paper we discuss the question if the production of Dirac or Majorana neutrinos in a simplified setup motivat...",
-      "url": "http://arxiv.org/abs/2612.14439v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14439v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.15362v1",
-      "modality_id": "annealing",
-      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
-      "domain_tag": "Quantum AI / Hybrid",
-      "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
-      "authors": "Giovanni S. Franco, Felipe Mahlow, Rafael Simões do Carmo, Pedro M. Prado et al.",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "quant-ph",
-        "cs.AI"
-      ],
-      "summary": "Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixed reservoir extracts features from the noisy input and th...",
-      "url": "http://arxiv.org/abs/2612.15362v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.15362v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.15380v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "Tight error tolerance thresholds for quantum key distribution",
-      "authors": "Zhenghang Shi, Xiao Ling, Quan Gu, Zhenyu Du et al.",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "The security of quantum key distribution rests on the principle that information gain entails disturbance. How much disturbance can Alice and Bob tolerate and still extract a secret key? For equal error rates in the tested bases, we prove that the BB84 threshold under general classical postprocessing of the prescribed $X/Z$ measurement outcomes is exactly...",
-      "url": "http://arxiv.org/abs/2612.15380v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.15380v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.14841v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "Integrated quantum key distribution:devices to networks",
-      "authors": "Yanni Ou, Xin Hua, Shang Gao, Xu Yan et al.",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "Quantum key distribution (QKD) is widely recognized as a foundational technology for future quantum-secure communications systems and networks.In recent years, advances in photonic integration have expanded QKD research from chip-level quantum-state preparation and measurement toward packaged systems, field-deployed transmission experiments, and network-l...",
-      "url": "http://arxiv.org/abs/2612.14841v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14841v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.14665v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures",
-      "authors": "Hsuan-Yun Hung, Jenq-Kuen Lee, Jia-Hui Su",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "categories": [
-        "cs.PL",
-        "cs.CR"
-      ],
-      "summary": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description. Fou...",
-      "url": "http://arxiv.org/abs/2612.14665v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14665v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.14674v1",
-      "modality_id": "trapped-ion",
-      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "FTCertQOS - A verified operating system for fault-tolerant quantum computers",
-      "authors": "John Zhuoyang Ye, Junyi Liu, Xiaodi Wu, Jens Palsberg et al.",
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "cs.OS",
-        "quant-ph"
-      ],
-      "summary": "Fault-tolerant quantum computation faces a system-level challenge. A large-scale fault-tolerant quantum computer requires a complex hybrid classical-quantum control system that not only executes correctly, but also responds fast and on time. A slow schedule makes encoded qubits idle, and the logical error rate (LER) rises. We present FTCertQOS, a verified...",
-      "url": "http://arxiv.org/abs/2612.14674v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14674v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.14103v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Logical Compiler for Pauli-based Computation with QLDPC Codes",
-      "authors": "Pratyush Anand, Dhruv Devulapalli, Brendan Pankovich, Dirk R. Englund et al.",
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "quant-ph",
-        "cs.AR",
-        "cs.ET"
-      ],
-      "summary": "A fault-tolerant quantum compiler translates a high-level quantum algorithm into a logical instruction set architecture (ISA) suited to the underlying error-correcting code and system architecture. For quantum low-density parity-check (QLDPC) codes, Pauli-based computation (PBC) is a natural logical ISA because multi-qubit Pauli product measurements (PPMs...",
-      "url": "http://arxiv.org/abs/2612.14103v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.14103v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.13887v1",
-      "modality_id": "photonic",
-      "topic_stream": "光量子電腦與矽光子 (Photonic)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
-      "authors": "Alessandro Romancino",
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "quant-ph"
-      ],
-      "summary": "Quantum information protocols are often developed under assumptions of ideal and perfect resources, while realistic systems operate within finite settings and noise. This thesis investigates how these limitations affect quantum information processing, using complex networks as a unifying framework. First, we study entanglement percolation in heterogeneous...",
-      "url": "http://arxiv.org/abs/2612.13887v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.13887v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.13997v1",
-      "modality_id": "topological-cat",
-      "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Scaling properties of measurement-induced phase transitions in one-dimensional free Majorana systems",
-      "authors": "Bo Fan, Igor Poboiko, Alexander D. Mirlin",
-      "published": "2026-12-08",
-      "updated": "2026-12-08",
-      "categories": [
-        "quant-ph",
-        "cond-mat.dis-nn"
-      ],
-      "summary": "We explore the measurement-induced phase transitions (MIPTs) in a Majorana-chain model involving unitary evolution with a nearest-neighbor coupling $J$ and monitoring implemented via a quantum state diffusion protocol. The numerically obtained phase diagram and scaling of observables are consistent with analytical predictions using the mapping to the nonl...",
-      "url": "http://arxiv.org/abs/2612.13997v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.13997v1.pdf"
     }
   ]
 }
