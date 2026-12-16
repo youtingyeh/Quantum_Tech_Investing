@@ -1,6 +1,6 @@
 {
   "schema_version": "2.5",
-  "updated_at": "2026-12-15T15:58:58Z",
+  "updated_at": "2026-12-16T09:45:42Z",
   "data_sources": {
     "financials": "Yahoo Finance API via Python yfinance (Gross Margin 毛利率, Debt-to-EBITDA 負債/EBITDA 比, Cash, Debt, EBITDA)",
     "papers": "arXiv Official Atom API (Quantum Computing, Quantum Cryptography QKD/QRNG, Post-Quantum Cryptography PQC, Quantum AI)",
@@ -971,275 +971,270 @@
   },
   "latest_arxiv_papers": [
     {
-      "arxiv_id": "2612.22532v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "arxiv_id": "2612.24763v1",
+      "modality_id": "trapped-ion",
+      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Machine-checked limits of topological qubits",
-      "authors": "Henry F. Legg",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "cond-mat.mes-hall",
-        "cond-mat.supr-con",
-        "quant-ph"
-      ],
-      "summary": "Machine-checkable proofs, in languages such as Lean, have let artificial intelligence begin to change mathematics, because an AI agent can test every step it proposes against the checker. Physics has no such target that can be checked purely in silico, since a physical claim must ultimately agree with reality. However, wherever theoretical physics describ...",
-      "url": "http://arxiv.org/abs/2612.22532v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22532v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.22522v1",
-      "modality_id": "superconducting",
-      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
-      "authors": "Gongyu Liu, Zhide Lu, Yiren Zou, Zitian Zhu et al.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "title": "Indefinite causal order in qubit--boson interactions",
+      "authors": "B. M. Rodríguez-Lara, L. M. Procopio",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
         "quant-ph"
       ],
-      "summary": "High-rate quantum low-density parity-check codes encode many logical qubits in a single block, offering a route to fault-tolerant quantum computation with lower overhead than that for surface codes. Bivariate bicycle codes, a leading family of such codes, have been demonstrated as quantum memories, but logical operations on their encoded qubits have yet t...",
-      "url": "http://arxiv.org/abs/2612.22522v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22522v1.pdf"
+      "summary": "Quantum switches coherently superpose different orders of quantum operations, but extending this capability to stationary light--matter systems without spatial routing is challenging. We propose a quantum-switch protocol that uses spectral selection to place the interactions of a stationary target qubit with two independent bosonic modes in indefinite cau...",
+      "url": "http://arxiv.org/abs/2612.24763v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24763v1.pdf"
     },
     {
-      "arxiv_id": "2612.22323v1",
+      "arxiv_id": "2612.24639v1",
+      "modality_id": "trapped-ion",
+      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Hierarchical learning of device noise from syndrome data",
+      "authors": "Manav Seksaria, Anil Prabhakar",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "quant-ph",
+        "stat.AP"
+      ],
+      "summary": "Syndrome measurements in quantum error correction carry information on the noise of the hardware. Existing syndrome-based estimators learn Pauli fault probabilities of one circuit, not parameters of the device. We fit a non-Pauli noise model of the device to experimental syndrome shots. The model has relaxation, dephasing, coherent over-rotation, crosstal...",
+      "url": "http://arxiv.org/abs/2612.24639v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24639v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.25012v1",
       "modality_id": "superconducting",
       "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
-      "authors": "Yuanchen Zhao, Zhengyi Han, Zi-Wen Liu",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "title": "QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing",
+      "authors": "Abhishek Panthee, Rajad Shakya",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "cs.DB",
+        "quant-ph"
+      ],
+      "summary": "Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attempt to integrate these algorithms with data encoding, fault-tolerant storage, and distributed consensus into a unified database architecture. We explore this design space with QNDB, a proof-of-concept quantum-native database...",
+      "url": "http://arxiv.org/abs/2612.25012v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.25012v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.24107v1",
+      "modality_id": "superconducting",
+      "topic_stream": "超導邏輯閘量子電腦 (Superconducting)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "One-step circuits with gates for strongly coupled spins: a 16-spin fluorine NMR spectrum on 16 superconducting qubits",
+      "authors": "Artemiy Burov, Clément Javerzac",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
         "quant-ph"
       ],
-      "summary": "Single-shot quantum error correction (QEC) enables reliable error suppression from a single round of noisy syndrome measurements per cycle, substantially reducing time overhead. Existing theoretical analyses of single-shot QEC have focused primarily on phenomenological stochastic noise models. Here we establish single-shot thresholds under circuit-level g...",
-      "url": "http://arxiv.org/abs/2612.22323v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22323v1.pdf"
+      "summary": "We compute the fluorine-19 nuclear magnetic resonance spectrum of anti-3,5-difluoroheptane, a 16-spin system at 11.75 T, on 16 superconducting qubits, with circuits of one step per time point. For the thermal-state signal of this molecule, a single Trotter step, or a single step that evolves each coupled pair exactly, reproduces only the weak-coupling mul...",
+      "url": "http://arxiv.org/abs/2612.24107v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24107v1.pdf"
     },
     {
-      "arxiv_id": "2612.22697v1",
+      "arxiv_id": "2612.24467v1",
+      "modality_id": "neutral-atom",
+      "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Benchmarking Entanglement Swapping Strategies in Repeater Chains",
+      "authors": "Matthew Barber, Stefano Pirandola",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Entanglement swapping is the main means by which quantum networks distribute entanglement over long distances. In practice, swaps do not always succeed, so the order in which a repeater chain performs them can greatly affect the rate at which it distributes end-to-end entanglement. We compare the performance of several established swapping strategies on r...",
+      "url": "http://arxiv.org/abs/2612.24467v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24467v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.24948v1",
       "modality_id": "photonic",
       "topic_stream": "光量子電腦與矽光子 (Photonic)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths",
-      "authors": "Matias Bundgaard-Nielsen, Jake Iles-Smith, Stephen Hughes",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "title": "Engineered Physical Memory in Quantum Neuromorphic Hardware: Photonic Quantum Memristors, Non-Markovian Dynamics and an Environmental Time-Series Benchmark",
+      "authors": "Domenica Dibenedetto, Salahuddin Nur",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
-        "quant-ph"
+        "quant-ph",
+        "physics.optics"
       ],
-      "summary": "Solid-state emitters in waveguides can generate and manipulate individual photons for photonic quantum technologies, but their coupling to lattice vibrations reshapes the quantum state of the outgoing light. To predict this state, we develop a numerically exact tensor-network method that combines a time-bin matrix product representation of the waveguide d...",
-      "url": "http://arxiv.org/abs/2612.22697v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22697v1.pdf"
+      "summary": "Physical memory that is usually treated as an imperfection in quantum devices may be useful for temporal processing. We set out how to test this for quantum neuromorphic hardware built from photonic quantum memristors. In such devices, memory can sit in a classical measurement record, in a retained optical mode coupled to a structured environment, or in b...",
+      "url": "http://arxiv.org/abs/2612.24948v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24948v1.pdf"
     },
     {
-      "arxiv_id": "2612.22642v1",
+      "arxiv_id": "2612.24567v1",
       "modality_id": "photonic",
       "topic_stream": "光量子電腦與矽光子 (Photonic)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing",
-      "authors": "Jakub Garwoła, Xiang Zou, Yuxuan Zhang, Dvira Segal",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "title": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
+      "authors": "Alexander Makarovskiy, Daniel J. Brod, Ulysse Chabaud, Ernesto F. Galvão et al.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
         "quant-ph"
       ],
-      "summary": "In fault-tolerant measurement-based quantum computation, logical qubits can be encoded as topological defects in a three-dimensional cluster state, and logical gates are implemented by manipulating these defects. While previous studies have established fault-tolerance thresholds for photonic quantum memories, noise benchmarks of a complete defect-based ga...",
-      "url": "http://arxiv.org/abs/2612.22642v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22642v1.pdf"
+      "summary": "Recent experimental progress has brought photonic quantum computing into a regime where large-scale implementations of the non-universal boson sampling model can arguably exceed state-of-the-art classical simulation for sampling tasks. However, translating this capability into useful applications has proved uneven, with some early proposals overtaken by c...",
+      "url": "http://arxiv.org/abs/2612.24567v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24567v1.pdf"
     },
     {
-      "arxiv_id": "2612.21355v1",
+      "arxiv_id": "2612.25126v1",
       "modality_id": "topological-cat",
       "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Quantum Memory Fano: Many-Observable Lower Bounds for Quantum Property Estimation with Persistent Memory",
-      "authors": "Ye Tao, Hong Shen",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "title": "Bulk Strong Zero Modes at Infinite-Randomness Criticality",
+      "authors": "Saurav Kantha, Cecile Monthus, Nicolas Laflorencie",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
-        "quant-ph",
-        "cs.IT"
-      ],
-      "summary": "Quantum memories are being built for networks, repeaters and sensors, yet it is not well understood when a small memory actually helps an experimenter learn about a quantum system. We answer this question for quantum property estimation, where $M$ expectation values $\\mathrm{Tr}(ρG_j)$ of an unknown state $ρ$ must all be estimated to additive error $ε$ fr...",
-      "url": "http://arxiv.org/abs/2612.21355v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.21355v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.22348v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography",
-      "authors": "Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "cs.PL",
-        "cs.CR"
-      ],
-      "summary": "As post-quantum deployment accelerates, lattice-based cryptography increasingly spans KEMs, signatures, and proof systems. Although these workloads share highly parallel polynomial arithmetic, their GPU implementations remain mostly handwritten and scheme-specific, entangling reusable computation with protocol-specific scheduling and control flow. This fr...",
-      "url": "http://arxiv.org/abs/2612.22348v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22348v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.22251v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
-      "authors": "Suvajyoti Biswas, Neel Kanth Kundu, Pankaj Kumar",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "eess.SP",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
         "quant-ph"
       ],
-      "summary": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass (OB) forwarding actions, so routing must jointly select a physical path and the forwarding role of each intermediate node under end-to-end Quantum Bit Error Rate (QBER) and module constraints. Existing approaches either optim...",
-      "url": "http://arxiv.org/abs/2612.22251v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.22251v1.pdf"
+      "summary": "Majorana zero modes are conventionally a hallmark of gapped topological phases, bound to the edges of the system and lost at criticality. Here we show that disorder can overturn both expectations: at the infinite-randomness critical point of the random transverse-field Ising chain, the Majorana zero modes are typically localized deep in the bulk. The asso...",
+      "url": "http://arxiv.org/abs/2612.25126v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.25126v1.pdf"
     },
     {
-      "arxiv_id": "2612.21855v1",
-      "modality_id": "pqc-crypto",
-      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
-      "domain_tag": "Post-Quantum Crypto (PQC)",
-      "title": "Benchmarking Hybrid Signatures: Resource Costs, Security Applicability, and Deployment Trade-offs",
-      "authors": "Mengqi Feng, Runze Zhao, Fanqi Kong, Zhaoxuan Li et al.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
-      "categories": [
-        "cs.CR"
-      ],
-      "summary": "A sufficiently powerful quantum computer would undermine the assumptions behind widely deployed RSA and elliptic-curve signatures, motivating a transition to post-quantum authentication. Hybrid signatures support this transition by com?bining traditional and post-quantum components. The way they are combined affects both the security guarantees and the co...",
-      "url": "http://arxiv.org/abs/2612.21855v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.21855v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.20441v1",
-      "modality_id": "neutral-atom",
-      "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
+      "arxiv_id": "2612.24978v1",
+      "modality_id": "topological-cat",
+      "topic_stream": "拓撲馬約拉納與玻色貓位元 (Topological & Cat)",
       "domain_tag": "Quantum Hardware / QEC",
-      "title": "Dark-Photon-Induced Electromagnetic Fields by a Conducting Spherical Shell",
-      "authors": "Xin Qi, Zhiguang Xiao, Han-Qing Zheng, Jinmian Li et al.",
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "categories": [
-        "hep-ph",
-        "hep-ex",
-        "quant-ph"
-      ],
-      "summary": "We study the ordinary electromagnetic field induced by dark-photon dark matter in a closed conducting spherical shell in the mass-eigenfield formalism. Unlike the usual treatment of dish antennas, which starts from a local planar approximation, the full spherical boundary conditions are retained in solving for the electromagnetic fields of the cavity syst...",
-      "url": "http://arxiv.org/abs/2612.20441v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.20441v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.20255v1",
-      "modality_id": "trapped-ion",
-      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Late-time OTOCs of circuits with non-Abelian symmetries",
-      "authors": "Yevgen Kotukh",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
+      "title": "Dissipative cat qubits without buffer modes",
+      "authors": "Samuel Cailleaux, Philippe Campagne-Ibarcq",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
         "quant-ph",
-        "cs.ET"
+        "cond-mat.mes-hall"
       ],
-      "summary": "Gharibyan et al. recently derived closed forms for the late-time out-of-time-order correlators (OTOCs) of charge-conserving random circuits and used them to benchmark a trapped-ion experiment. We extend the theory to arbitrary compact symmetry groups, where single-site operators are not symmetric. For unitaries that are Haar random within each symmetry se...",
-      "url": "http://arxiv.org/abs/2612.20255v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.20255v1.pdf"
+      "summary": "Engineered dissipation autonomously protects quantum information, most prominently in dissipative cat qubits, where a lossy buffer mode turns a nonlinear interaction into two-photon dissipation. In realistic circuits, the same interaction, together with the filters and parasitic modes around the buffer, also opens undesired dissipation channels and induce...",
+      "url": "http://arxiv.org/abs/2612.24978v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24978v1.pdf"
     },
     {
-      "arxiv_id": "2612.20125v1",
-      "modality_id": "trapped-ion",
-      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Quantum Information Advantage in Store-and-Query Problems on Superconducting Quantum Processors",
-      "authors": "Burhan Gülbahar",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "categories": [
-        "quant-ph",
-        "cs.IT",
-        "eess.SP"
-      ],
-      "summary": "Store-and-query problems arise when a receiver must keep data until a later input selects the computation. A trapped-ion experiment recently certified quantum information advantage: classical protocols reaching a quantum memory's score provably need more bits than its qubits. We present, to our knowledge, the first quantum information advantage on superco...",
-      "url": "http://arxiv.org/abs/2612.20125v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.20125v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.19591v1",
-      "modality_id": "neutral-atom",
-      "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "A Continuously Reloaded Alkali--Alkaline-Earth Atom Array",
-      "authors": "Yi J. Zhu, Haley M. Nguyen, Bob Bao, Charles Etienne Staub et al.",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
-      "categories": [
-        "quant-ph",
-        "cond-mat.quant-gas",
-        "physics.atom-ph"
-      ],
-      "summary": "Emerging applications of neutral-atom arrays require continuous operation and atoms serving distinct roles, such as data and ancilla qubits. We realize a continuously reloaded $^{171}$Yb--$^{87}$Rb array, combining atoms well suited to each role, where Rb replenishment and imaging preserve Yb nuclear-spin coherence without shielding or shelving. Both spec...",
-      "url": "http://arxiv.org/abs/2612.19591v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.19591v1.pdf"
-    },
-    {
-      "arxiv_id": "2612.19771v1",
+      "arxiv_id": "2612.24155v1",
       "modality_id": "annealing",
       "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
       "domain_tag": "Quantum AI / Hybrid",
-      "title": "Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing",
-      "authors": "Pavel Chuklanov",
-      "published": "2026-12-12",
-      "updated": "2026-12-12",
+      "title": "When Exponentially Small Quantum-Annealing Gaps Meet Classical Hardness",
+      "authors": "Xianjue Zhao, Fangcheng Wang, Biao Wu",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
         "quant-ph"
       ],
-      "summary": "Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum al...",
-      "url": "http://arxiv.org/abs/2612.19771v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.19771v1.pdf"
+      "summary": "An exponentially small energy gap can obstruct quantum annealing. Can such instances be solved efficiently by classical algorithms? We study quantum annealing for the maximum independent set (MIS) problem using the standard Rydberg encoding. We identify a class of graphs for which the minimum energy gap is exponentially small and we show that no determini...",
+      "url": "http://arxiv.org/abs/2612.24155v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24155v1.pdf"
     },
     {
-      "arxiv_id": "2612.18912v1",
-      "modality_id": "trapped-ion",
-      "topic_stream": "離子阱量子電腦 (Trapped-Ion)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Experimental Demonstration of Long-Distance Air-to-Ground Photon-Ion Interaction",
-      "authors": "Sheng-Hsuan Huang, Hans Dang, Sebastian Luff, Thomas Dirmeier et al.",
-      "published": "2026-12-11",
-      "updated": "2026-12-11",
+      "arxiv_id": "2612.24053v1",
+      "modality_id": "annealing",
+      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
+      "domain_tag": "Quantum AI / Hybrid",
+      "title": "Two-Stage Adaptive QUBO Optimization for Preference-Aware Stock Selection and Portfolio Allocation",
+      "authors": "Po-Hung Liu, Yen-Jui Chang",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "This study develops a two-stage adaptive Quadratic Unconstrained Binary Optimization (QUBO) framework that integrates preference-aware stock selection with market-informed portfolio allocation using classical simulated annealing. A common QUBO energy model adapts its allocation objectives through predefined parameter policies. Experiments over 24 quarters...",
+      "url": "http://arxiv.org/abs/2612.24053v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24053v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.23575v1",
+      "modality_id": "annealing",
+      "topic_stream": "量子退火與伊辛最佳化 (Quantum Annealing)",
+      "domain_tag": "Quantum AI / Hybrid",
+      "title": "Predicting Quantum Tunneling and Annealing from the Classical Landscape of Kerr-Cat Networks",
+      "authors": "Yaocheng Chen, Jiapei Zhuang",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "Quantum annealers built from Kerr parametric oscillators (KPOs) are limited by avoided crossings where two sign configurations swap energy order. Because the pump that sweeps the network through a crossing also enlarges its cat states, the tunnel coupling $Δ_{\\mathrm c}(p)$ decays exponentially across the linear level difference $\\varepsilon(p)$, creating...",
+      "url": "http://arxiv.org/abs/2612.23575v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.23575v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.24964v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",
+      "authors": "Vaisakh Mannalath, Víctor Zapatero, Xoel Sixto, Marcos Curty",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "categories": [
+        "quant-ph"
+      ],
+      "summary": "In standard analyses, the secret key rate of decoy-state BB84 quantum key distribution is limited by how tightly one can upper bound the phase-error rate of the single-photon signals. Such a bound depends on single-photon counts that are only known to lie within decoy-state confidence intervals. Here, we prove that one end of each confidence interval is e...",
+      "url": "http://arxiv.org/abs/2612.24964v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24964v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.24573v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "Gigacount-per-second single-photon detection with sub-50-ps timing jitter using superconducting nanowires",
+      "authors": "Dianpeng Wang, Jia Huang, Hao Liu, Haoji Wang et al.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
         "quant-ph",
-        "physics.atom-ph",
+        "physics.app-ph",
         "physics.optics"
       ],
-      "summary": "The realization of long-distance quantum networks poses one of the main challenges in establishing a global quantum internet. In recent years, there has been a focus on using satellites or other high-altitude platforms and free-space optical links to overcome distance limitations due to absorption in fiber networks. Yet, extending those connections beyond...",
-      "url": "http://arxiv.org/abs/2612.18912v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.18912v1.pdf"
+      "summary": "High-throughput single-photon detection with high temporal resolution remains a critical bottleneck in advanced photonic systems. Despite remarkable advances in superconducting nanowire single-photon detectors (SNSPDs) that have enabled deep-space laser communication and high-rate quantum key distribution, achieving gigacount-per-second (Gcps) detection r...",
+      "url": "http://arxiv.org/abs/2612.24573v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24573v1.pdf"
     },
     {
-      "arxiv_id": "2612.19265v1",
-      "modality_id": "neutral-atom",
-      "topic_stream": "中性原子陣列量子電腦 (Neutral-Atom)",
-      "domain_tag": "Quantum Hardware / QEC",
-      "title": "Mixed dark states in multilevel cavity-atom systems",
-      "authors": "Paul Haffner, Robert Mattes, Sebastian Slama, Igor Lesanovsky et al.",
-      "published": "2026-12-11",
-      "updated": "2026-12-11",
+      "arxiv_id": "2612.24551v1",
+      "modality_id": "pqc-crypto",
+      "topic_stream": "量子加密 (QKD) 與後量子密碼學 (PQC)",
+      "domain_tag": "Post-Quantum Crypto (PQC)",
+      "title": "Dispersiveness of Faraday Mirrors Used to Compensate Random Polarization Distortion is Mitigated by the Randomness Itself",
+      "authors": "Salem F. Hegazy, Salah S. A. Obayya, Bahaa E. A. Saleh",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "categories": [
-        "cond-mat.stat-mech",
         "quant-ph"
       ],
-      "summary": "Electromagnetically induced transparency (EIT) is the paradigmatic setting for the emergence of so-called dark states. The latter form when destructive interference between excitation pathways decouples the system of interest from its environment. Because of this decoupling, dark states generally manifest as pure quantum states. Here we investigate a many...",
-      "url": "http://arxiv.org/abs/2612.19265v1",
-      "pdf_url": "http://arxiv.org/pdf/2612.19265v1.pdf"
+      "summary": "Faraday mirrors, widely used to compensate random polarization distortion in retracing fibers, as in quantum key distribution, may be operated with shorter pulses than previously thought, since their dispersion is remarkably mitigated by randomness itself.",
+      "url": "http://arxiv.org/abs/2612.24551v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.24551v1.pdf"
+    },
+    {
+      "arxiv_id": "2612.23429v1",
+      "modality_id": "photonic",
+      "topic_stream": "光量子電腦與矽光子 (Photonic)",
+      "domain_tag": "Quantum Hardware / QEC",
+      "title": "Spectrally reconfigurable, deterministically separated, and high-purity integrated photon-pair source",
+      "authors": "Tristan Kuttner, Matthieu Borello, Rachel Grange, Robert J. Chapman",
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "summary": "Birefringence is often treated as a nuisance in integrated photonics, yet it can be turned into a resource for quantum light sources. Scalable photonic quantum technologies require pure, indistinguishable, and spatially separated photons at a chosen wavelength, but integrated sources have so far provided these properties only at the expense of one another...",
+      "url": "http://arxiv.org/abs/2612.23429v1",
+      "pdf_url": "http://arxiv.org/pdf/2612.23429v1.pdf"
     }
   ]
 }
